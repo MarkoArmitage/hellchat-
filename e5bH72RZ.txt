@@ -1,0 +1,3 @@
+Nahraďte clipper_dll[]a clipper_dll_lenskutočnými binárnymi údajmi a dĺžkou knižnice DLL Clipper.
+Skompilujte kód pomocou kompilátora C++ s /GS-príznakom na zakázanie kontrol zabezpečenia vyrovnávacej pamäte. Môžete použiť niečo ako tento príkazový riadok:
+cl /GS- /EHsc /IC:\Windows\System32\ keylogger.cpp /link /LIBPATH:C:\Windows\System32 kernel32.lib user32.lib
